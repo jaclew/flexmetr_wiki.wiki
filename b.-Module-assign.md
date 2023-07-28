@@ -71,9 +71,9 @@ assign.py --metadata_file metadata.tsv --column "#family" --input test_genomes.d
 ```
 
 ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/1a22cc5f-5c80-4074-a232-e33d67b346a7)\
-Raw tree
+Shown above is the raw tree
 
 ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/978a7696-4781-49c9-ab05-0be9eb1f49ea)\
-Image after importing ITOL naming file and coloring file
+Shown above is the tree after importing ITOL naming file and coloring file
 
 
