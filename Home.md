@@ -1,1 +1,1 @@
-Welcome to the flexmetr_wiki wiki!
+Welcome to the flexmetr wiki! See sections in the right menu.
