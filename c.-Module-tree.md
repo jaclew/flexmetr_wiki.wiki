@@ -3,12 +3,12 @@ The tree-module is used to de-branch and collapse phylogenetic trees. De-branchi
 # De-branch and collapse based on distance
 * De-branch tree based on distance:
 ```
-tree.py --input test_genomes.dnd --prune 0.05
+tree.py --input test_genomes.dnd --debranch 0.05
 ```
 
 * De-branch tree based on distance and collapse nodes:
 ```
-tree.py --input test_genomes.dnd --prune 0.05 --collapse
+tree.py --input test_genomes.dnd --debranch 0.05 --collapse
 ```
 
 > ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/e223a541-a419-4212-a5df-ca509893c87e)\
