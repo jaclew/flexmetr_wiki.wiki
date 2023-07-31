@@ -11,7 +11,7 @@ tree.py --input test_genomes.dnd --prune 0.05
 tree.py --input test_genomes.dnd --prune 0.05 --collapse
 ```
 
-> ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/eb12133e-3de6-4fa5-b4f7-66268216ab66)\
+> ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/e223a541-a419-4212-a5df-ca509893c87e)\
 > Phylogenetic trees showing the raw tree (left), the de-branched tree (middle), and collapsed tree (right)
 
 # De-branch and collapse based on metadata
@@ -33,7 +33,7 @@ tree.py --input test_genomes.dnd --metadata_file metadata.tsv --column genus | a
 tree.py --input test_genomes.dnd --metadata_file metadata.tsv --column genus --collapse | assign.py --input - --metadata_file metadata.tsv --columns "#family_#genus_#species_#accession"
 ```
 
-> ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/a06f2cb2-b86a-419f-8271-2b96a7cd2c4c)\
+> ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/e7ae38c6-c2fd-4817-b6fb-e9640bb0ce71)\
 > Phylogenetic trees showing raw (left) and de-branched tree (right)
 
 > ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/31770086-9d98-4176-a9be-1f37ceaca139)\
