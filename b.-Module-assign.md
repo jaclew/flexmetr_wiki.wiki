@@ -1,4 +1,4 @@
-The Module `assign` is used on any input file, stream, or path (`--scan_input` required for "path"; will convert path to a list of content at that path). It will connect to the database (or metadata-file) and use data in specified columns. Columns can be selected as a single value, a comma-separated list, or as a formatter-string with hashtags denoting keys/columns in the database. There are options for how to handle missing data (see `--help`).
+The Module `assign` is used on any input file, stream, or path (`--scan_input` required for "path"; will convert path to a list of content at that path). It will connect to the database (or metadata-file) and by default match accession numbers in the input to data in user-specified columns. Columns can be selected as a single value, a comma-separated list, or as a formatter-string with hashtags denoting keys/columns in the database. There are options for how to handle accessions which miss data in the database (see `--help`).
 
 ## Raw tree
 For example, this tree with accession numbers can be transformed to a tree with descriptive content ...
