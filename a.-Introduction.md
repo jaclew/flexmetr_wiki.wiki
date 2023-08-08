@@ -1,3 +1,9 @@
+Installation and setting up environment:
+mamba create -n FLEXMETR_ALPHA ete3
+
+conda activate FLEXMETR_ALPHA
+pip install <path_to_flexmetr_alpha>/
+
 Guide files:
 * test_genomes.dnd
 * metadata.tsv
