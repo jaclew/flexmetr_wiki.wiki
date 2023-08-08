@@ -1,5 +1,9 @@
 Guide files:
-metadata.tsv
+* test_genomes.dnd
+* metadata.tsv
+
+Tree-file:
+* Various (N=111) test genomes of family Francisellaceae (N=43; multiple genus and species), genus Burkholderia (N=67), and E. coli (N=1).
 
 Metadata-file columns: 
 * Accession
