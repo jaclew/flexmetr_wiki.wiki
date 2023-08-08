@@ -64,6 +64,9 @@ GCA_000292915.1-cepacia-D.fasta
 GCA_000313385.1-tularensis.fasta
 ```
 
+## Handling input accessions without metadata
+Accessions that do not have a matching entry in the database are by default passed to the output without formatting. The user can get information about the number of matched and missing accessions of the input by invoking the `--notify_missing` argument. Missing accession numbers may be skipped by `--skip_missing` or printed as the output by `--print_missing`. 
+
 ## ITOL-config files
 It can produce an ITOL naming file:
 ```
