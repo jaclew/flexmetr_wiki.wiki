@@ -36,6 +36,6 @@ tree.py --input test_genomes.dnd --metadata_file metadata.tsv --column genus --c
 > ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/e7ae38c6-c2fd-4817-b6fb-e9640bb0ce71)\
 > Phylogenetic trees showing raw (left) and de-branched tree (right)
 
-> ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/31770086-9d98-4176-a9be-1f37ceaca139)\
+> ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/aed31a23-fa69-4bf7-8a75-11a354a0ba03)\
 > The final collapsed tree
 
