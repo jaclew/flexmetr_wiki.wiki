@@ -78,6 +78,9 @@ Or a coloring-file (here coloring families)
 assign.py --metadata_file metadata.tsv --column "#family" --input test_genomes.dnd --itol_colors
 ```
 
+If accessions are parsed from an input tree that does not have node-names formatted as "accession number" (e.g., they are named as <family>_<genus>_<species>_<accession>) then the full name is included to the ITOL mapping-files by invoking `--keep_input_names`.
+
+
 ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/1a22cc5f-5c80-4074-a232-e33d67b346a7)\
 Shown above is the raw tree
 
