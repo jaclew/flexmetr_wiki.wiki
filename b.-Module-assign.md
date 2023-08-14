@@ -85,7 +85,7 @@ ls my_interesting_genome_files/ | assign.py --metadata_file metadata.tsv --colum
 grep "francisella" metadata.tsv | cut -f1 | assign.py --metadata_file metadata.tsv --column "#family_#genus#_#species_#accession" --input - --itol_names
 ```
 
-If accessions are parsed from an input tree that does not have node-names formatted as "accession number" (e.g., they are named as `<family>_<genus>_<species>_<accession>`) then the full name is included to the ITOL mapping-files by invoking `--keep_input_names`.
+If the accessions parsed from an input should match node-names in the tree that are not formatted as "accession number" (e.g., they are named as `<family>_<genus>_<species>_<accession>`) then `--keep_input_names` will include the full name to the ITOL mapping-files.
 
 
 ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/1a22cc5f-5c80-4074-a232-e33d67b346a7)\
