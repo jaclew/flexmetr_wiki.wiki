@@ -68,6 +68,7 @@ GCA_000313385.1-tularensis.fasta
 Suppose there are files listed in the directory `test_genomes`. These files can be copied-and-named into a new directory:
 
 ```
+# Show contents of input directory
 find test_genomes -name "*fasta"
 
 test_genomes/GCF_000687455.2.fasta
@@ -77,8 +78,10 @@ test_genomes/GCF_001039005.1.fasta
 test_genomes/GCA_009914575.1.fasta
 test_genomes/GCF_001653955.1.fasta
 
+# Find and copy files as renamed files in new folder
 find test_genomes -name "*fasta" | ./assign.py --metadata_file metadata.tsv --columns "#family_#genus_#species_#accession" --input - --rename_files_dir test_genomes_renamed
 
+# Show contents of output directory
 ls test_genomes_renamed
 
 Burkholderiaceae_Burkholderia_sp000687455_GCF_000687455.2.fasta
