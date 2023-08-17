@@ -78,8 +78,8 @@ find test_genomes -name "*fasta"
 
 test_genomes/GCF_000687455.2.fasta
 test_genomes/GCF_001039005.1.fasta
-...
-...
+..
+..
 test_genomes/GCA_009914575.1.fasta
 test_genomes/GCF_001653955.1.fasta
 
@@ -91,13 +91,13 @@ ls test_genomes_renamed
 
 Burkholderiaceae_Burkholderia_sp000687455_GCF_000687455.2.fasta
 Burkholderiaceae_Burkholderia_cepacia-C_GCF_001039005.1.fasta
-...
-...
+..
+..
 Burkholderiaceae_Burkholderia_gladioli-B_GCA_009914575.1.fasta
 Francisellaceae_Francisella_persica_GCF_001653955.1.fasta
 ```
 
-Optionally, the "find-assign" pipe is excluded by asking `assign` to interpret the input as a path and scan its contents:
+Alternatively, the "find-assign" pipe is excluded by asking `assign` to interpret the input as a path and scan its contents:
 ```
 ./assign.py --metadata_file metadata.tsv --columns "#family_#genus_#species_#accession" --input test_genomes --scan_input --rename_files_dir test_genomes_renamed
 ```
