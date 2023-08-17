@@ -64,6 +64,36 @@ GCA_000292915.1-cepacia-D.fasta
 GCA_000313385.1-tularensis.fasta
 ```
 
+## Naming input files to a directory
+Suppose there are files listed in the directory `test_genomes`. These files can be copied-and-named into a new directory:
+
+```
+find test_genomes -name "*fasta"
+
+test_genomes/GCF_000687455.2.fasta
+test_genomes/GCF_001039005.1.fasta
+...
+...
+test_genomes/GCA_009914575.1.fasta
+test_genomes/GCF_001653955.1.fasta
+
+find test_genomes -name "*fasta" | ./assign.py --metadata_file metadata.tsv --columns "#family_#genus_#species_#accession" --input - --rename_files_dir test_genomes_renamed
+
+ls test_genomes_renamed
+
+Burkholderiaceae_Burkholderia_sp000687455_GCF_000687455.2.fasta
+Burkholderiaceae_Burkholderia_cepacia-C_GCF_001039005.1.fasta
+...
+...
+Burkholderiaceae_Burkholderia_gladioli-B_GCA_009914575.1.fasta
+Francisellaceae_Francisella_persica_GCF_001653955.1.fasta
+```
+
+Optionally, the "find-assign" pipe is excluded by asking `assign` to interpret the input as a path and scan its contents:
+```
+./assign.py --metadata_file metadata.tsv --columns "#family_#genus_#species_#accession" --input test_genomes --scan_input --rename_files_dir test_genomes_renamed
+```
+
 ## Handling input accessions without metadata
 Accessions that do not have a matching entry in the database are by default passed to the output without formatting. The user can get information about the number of matched and missing accessions of the input by invoking the `--notify_missing` argument. Missing accession numbers may be skipped by `--skip_missing` or printed as the output by `--print_missing`. 
 
