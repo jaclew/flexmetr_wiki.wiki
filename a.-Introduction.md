@@ -1,7 +1,7 @@
 # Installation
 Set up environment
 ```
-mamba create -n FLEXMETR_ALPHA ete3
+mamba create -n FLEXMETR_ALPHA ete3 matplotlib
 ```
 
 Install flexmetr from local alpha-distribution
