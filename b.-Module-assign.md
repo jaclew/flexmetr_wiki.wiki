@@ -132,4 +132,5 @@ Shown above is the raw tree
 ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/978a7696-4781-49c9-ab05-0be9eb1f49ea)\
 Shown above is the tree after importing ITOL naming file and coloring file
 
-
+## Custom identifiers
+Custom identifiers are supplied by the `--id_list` argument. One identifier per row is expected.
