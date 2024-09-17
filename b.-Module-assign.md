@@ -143,7 +143,7 @@ Download genome fasta and metadata CSV file. Example phylogeny computed using MA
 
 Using FlexMetR and BV-BRC metadata CSV, add information to treefile:
 ```
-# Get IDs from downloaded fasta
+# Get IDs from downloaded fasta (FlexMetR needs to know which IDs to look for in the metadata file)
 grep ">" BVBRC_orthopoxvirus.fasta | cut -d ' ' -f1 | cut -d '|' -f2 > ids.list
 
 # Add metadata with FlexMetR using BV-BRC CSV file (genome accessions exist in column 43)
