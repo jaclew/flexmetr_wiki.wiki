@@ -134,3 +134,21 @@ Shown above is the tree after importing ITOL naming file and coloring file
 
 ## Custom identifiers
 Custom identifiers are supplied by the `--id_list` argument. One identifier per row is expected.
+
+## Working with BV-BRC datasets
+Download genome fasta and metadata CSV file. Example phylogeny computed using MAFFT and IQ-TREE:
+
+![image](https://github.com/user-attachments/assets/ba17b9e3-babe-4cfe-af91-542b21219eca)
+Tree view of IQ-TREE <basename>.treefile
+
+Using FlexMetR and BV-BRC metadata CSV, add information to treefile
+```
+# Get IDs from downloaded fasta
+grep ">" BVBRC_orthopoxvirus.fasta | cut -d ' ' -f1 | cut -d '|' -f2 > ids.list
+
+# Add metadata with FlexMetR using BV-BRC CSV file (genome accessions exist in column 43)
+flexmetr_alpha assign --input BVBRC_orthopoxvirus.treefile --id_list ids.list --metadata_file BVBRC_orthopoxvirus.csv --metadata_file_sep , --metadata_file_accession 43 --cols "#Genome Name-#GenBank Accessions" --clean_names --clean_bvbrc > BVBRC_orthopoxvirus.renamed.treefile
+```
+
+![image](https://github.com/user-attachments/assets/2f7ba392-d199-4f7c-af46-d4ba4eb9525f)
+Tree view with added metadata
