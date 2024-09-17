@@ -141,7 +141,7 @@ Download genome fasta and metadata CSV file. Example phylogeny computed using MA
 ![image](https://github.com/user-attachments/assets/ba17b9e3-babe-4cfe-af91-542b21219eca)
 Tree view of IQ-TREE <basename>.treefile
 
-Using FlexMetR and BV-BRC metadata CSV, add information to treefile
+Using FlexMetR and BV-BRC metadata CSV, add information to treefile:
 ```
 # Get IDs from downloaded fasta
 grep ">" BVBRC_orthopoxvirus.fasta | cut -d ' ' -f1 | cut -d '|' -f2 > ids.list
