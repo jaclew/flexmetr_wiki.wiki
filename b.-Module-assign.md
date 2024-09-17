@@ -147,7 +147,7 @@ Using FlexMetR and BV-BRC metadata CSV, add information to treefile:
 grep ">" BVBRC_orthopoxvirus.fasta | cut -d ' ' -f1 | cut -d '|' -f2 > ids.list
 
 # Add metadata with FlexMetR using BV-BRC CSV file (genome accessions exist in column 43)
-flexmetr_alpha assign --input BVBRC_orthopoxvirus.treefile --id_list ids.list --metadata_file BVBRC_orthopoxvirus.csv --metadata_file_sep , --metadata_file_accession 43 --cols "#Genome Name-#GenBank Accessions" --clean_names --clean_bvbrc > BVBRC_orthopoxvirus.renamed.treefile
+flexmetr_alpha assign --input BVBRC_orthopoxvirus.treefile --id_list ids.list --metadata_file BVBRC_orthopoxvirus.csv --metadata_file_sep , --metadata_file_accession 43 --cols "#Genome Name-#GenBank Accessions" --clean_bvbrc > BVBRC_orthopoxvirus.renamed.treefile
 ```
 
 ![image](https://github.com/user-attachments/assets/2f7ba392-d199-4f7c-af46-d4ba4eb9525f)
