@@ -127,10 +127,10 @@ If the accessions parsed from an input should match node-names in the tree that 
 
 
 ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/1a22cc5f-5c80-4074-a232-e33d67b346a7)\
-Shown above is the raw tree
+**Figure:** Shown above is the raw tree
 
 ![image](https://github.com/jaclew/flexmetr_wiki/assets/42406523/978a7696-4781-49c9-ab05-0be9eb1f49ea)\
-Shown above is the tree after importing ITOL naming file and coloring file
+**Figure:** Shown above is the tree after importing ITOL naming file and coloring file
 
 ## Custom identifiers
 Custom identifiers are supplied by the `--id_list` argument. One identifier per row is expected.
@@ -139,7 +139,7 @@ Custom identifiers are supplied by the `--id_list` argument. One identifier per 
 Download genome fasta and metadata CSV file. Example phylogeny computed using MAFFT and IQ-TREE:
 
 ![image](https://github.com/user-attachments/assets/ba17b9e3-babe-4cfe-af91-542b21219eca)
-Tree view of IQ-TREE <basename>.treefile
+**Figure:** Tree view of IQ-TREE <basename>.treefile
 
 Using FlexMetR and BV-BRC metadata CSV, add information to treefile:
 ```
@@ -151,4 +151,4 @@ flexmetr_alpha assign --input BVBRC_orthopoxvirus.treefile --id_list ids.list --
 ```
 
 ![image](https://github.com/user-attachments/assets/2f7ba392-d199-4f7c-af46-d4ba4eb9525f)
-Tree view with added metadata
+**Figure:** Tree view with added metadata
