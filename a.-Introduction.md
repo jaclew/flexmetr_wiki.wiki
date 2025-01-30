@@ -1,7 +1,7 @@
 # Installation
 Some modules of FlexMetR require dependencies that can be set up inside an environment:
 ```
-mamba create -n FLEXMETR_ALPHA ete3 matplotlib
+mamba create -n FLEXMETR_ALPHA ete3 matplotlib biopython
 ```
 
 Install flexmetr from local alpha-distribution
